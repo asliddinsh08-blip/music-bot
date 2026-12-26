@@ -1,8 +1,12 @@
 import os, subprocess, requests
 
-query = os.environ['QUERY']
+query = os.environ['QUERY'].strip()
 chat_id = os.environ['CHAT_ID']
 token = os.environ['BOT_TOKEN']
+
+# /start va /help buyruqlarini e'tiborsiz qoldirish
+if query.startswith('/'):
+    exit(0)
 
 subprocess.run([
     'yt-dlp', f'scsearch1:{query}',
