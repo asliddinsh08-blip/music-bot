@@ -5,7 +5,7 @@ chat_id = os.environ['CHAT_ID']
 token = os.environ['BOT_TOKEN']
 
 subprocess.run([
-    'yt-dlp', f'ytsearch1:{query}',
+    'yt-dlp', f'scsearch1:{query}',
     '-x', '--audio-format', 'mp3',
     '--audio-quality', '192',
     '-o', 'song.%(ext)s'
